@@ -1,0 +1,183 @@
+.home-page {
+  min-height: 100vh;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.8), rgba(118, 75, 162, 0.8)),
+              url('/images/hero-bg.jpg') center/cover;
+  color: white;
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.weather-section {
+  padding: 2rem;
+  background: white;
+}
+
+.weather-card {
+  max-width: 300px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+}
+
+.weather-info {
+  margin-top: 1rem;
+}
+
+.temperature {
+  font-size: 2rem;
+  font-weight: bold;
+  display: block;
+}
+
+.condition {
+  font-size: 1.1rem;
+}
+
+.featured-section,
+.cities-section {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.featured-section h2,
+.cities-section h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #2c3e50;
+  font-size: 2.5rem;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.featured-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.featured-card:hover {
+  transform: translateY(-5px);
+}
+
+.featured-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.featured-content {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.featured-content h3 {
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+}
+
+.featured-content p {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.city-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #667eea;
+}
+
+.city-card h3 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.city-altitude {
+  color: #667eea;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.city-description {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.city-attractions ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.city-attractions li {
+  padding: 0.25rem 0;
+  color: #555;
+}
+
+.city-attractions li:before {
+  content: "✓ ";
+  color: #667eea;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-content p {
+    font-size: 1rem;
+  }
+  
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .featured-section,
+  .cities-section {
+    padding: 2rem 1rem;
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "gilgit-baltistan-tourist-guide",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tourist Information & Guide System for Gilgit Baltistan - A React Vite application showcasing the beautiful attractions of Northern Pakistan",
+  "author": "GB Tourism Board <info@gb-tourism.gov.pk>",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "vite",
+    "tourist",
+    "gilgit-baltistan",
+    "travel",
+    "tourism",
+    "pakistan",
+    "attractions"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/gilgit-tourist-guide.git"
+  },
+  "homepage": "https://your-username.github.io/gilgit-tourist-guide",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "lint:fix": "eslint . --ext js,jsx --fix",
+    "format": "prettier --write src/"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "eslint": "^8.38.0",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.3.4",
+    "gh-pages": "^5.0.0",
+    "prettier": "^2.8.7",
+    "vite": "^4.3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
